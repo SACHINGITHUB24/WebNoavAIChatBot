@@ -1,0 +1,131 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Nova Crew</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: url('https://www.toptal.com/designers/subtlepatterns/uploads/double-bubble-outline.png');
+       
+    }
+
+    /* .start {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 35px 25px;
+      width: 320px;
+      background-color: rgba(232, 232, 232, 0.063);
+      border: 1px solid black;
+      border-radius: 18px;
+      text-align: center;
+    } */
+
+    .start {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 25px;
+  width: 320px;
+  background-color: #fff; /* Pure white card */
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08); /* Soft shadow */
+}
+
+
+    .start img {
+      border: 1px solid rgb(0, 0, 0);
+      border-radius: 50%;
+      height: 190px;
+      width: auto;
+      margin-bottom: 18px; 
+      mix-blend-mode: multiply;
+    }
+
+    .start h3 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #000f89;
+      margin-bottom: 10px;
+      line-height: 1.4;
+    }
+
+    .start h4 {
+      font-size: 14px;
+      font-weight: 400;
+      color: #444;
+      line-height: 1.5;
+      margin-bottom: 22px;
+    }
+
+    .start a {
+      display: inline-block;
+      padding: 12px;
+      width: 220px;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #000F89, #0033cc);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 15px;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .start a:hover {
+      background: linear-gradient(135deg, #000a5c, #002080);        
+      transform: translateY(-2px);
+    }
+    .start input{
+        margin-bottom: 22px;
+        padding: 10px;
+        border-radius: 50px;
+        width: 220px;
+        border: none;
+        background-color: #f2f2f2;
+        outline: none;
+
+    }
+    .start input::placeholder{
+        color: #aaa;
+        font-size: 14px;
+    }
+
+
+
+
+
+  </style>
+</head>
+
+<body>
+    
+  <div class="start">
+    <img src="https://i.ibb.co/tTW6x6wH/web-nova-crew-logo.jpg" alt="Web Nova Crew Logo">
+    <form action="/Auth" method="post">
+        <input type="text" placeholder="Enter Your Name" name="username">
+        <input type="email" placeholder="Enter Your Email Address" name="email">
+    </form>
+    <a href="/Chat">Start Conversation &raquo;</a>
+  </div>
+</body>
+
+</html>
